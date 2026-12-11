@@ -25,7 +25,7 @@ Transmission Channel Analysis (TCA) is a framework — developed by Enrico Wegne
 ## Selected research
 
 - Transmission Channel Analysis in Dynamic Models (job market paper) — proposes TCA. https://arxiv.org/abs/2405.18987
-- The Anatomy of Monetary Policy Transmission: Which channels matter? (with Kristina Bluwstein and Michael McLeay, Bank of England) — applies TCA to decompose UK monetary policy transmission.
+- The Anatomy of Monetary Policy Transmission: Which channels matter? (with Kristina Bluwstein and Michael McLeay, Bank of England) — applies TCA to decompose UK monetary policy transmission. https://enricowegner.com/assets/bluwstein-mcleay-wegner.pdf
 
 ## Links
 
