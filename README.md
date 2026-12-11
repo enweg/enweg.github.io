@@ -84,6 +84,7 @@ authors: "Lastname, Wegner & Coauthor"   # the meta line
 venue: "Journal / Conference 2025"        # rendered in italics after the authors
 date: "2025-03-01"                        # ISO date — controls sort order
 doi: "10.1109/XXXX"                       # renders a "DOI: … →" link
+pdf: "assets/my-paper.pdf"                # renders a "PDF →" link; drop the file in assets/
 description: "A full abstract, as long as you like."   # optional; long ones get a "Read more"
 showFullAbstract: true                    # optional — always show the full abstract (see below)
 embargo: true                             # shows the amber "under embargo" badge instead of a DOI
